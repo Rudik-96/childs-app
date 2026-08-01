@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="theme-color" content="#131A29">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>Մուլտիկներ 🎬</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='42' fill='%23C22B36'/%3E%3Cpath d='M40 32 L74 50 L40 68 Z' fill='%23FFF3DC'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+
+  <!-- ═══ Список мультиков ═══ -->
+  <main class="screen screen-list on" id="screenList">
+    <header class="listhead">
+      <div><h2>Մուլտիկներ 🎬</h2><small>Միայն ընտրված մուլտիկներ</small></div>
+    </header>
+    <div class="grid" id="grid"></div>
+    <footer class="foot">Արև · демо</footer>
+  </main>
+
+  <!-- ═══ Запертый плеер ═══ -->
+  <div class="player" id="playerScreen">
+    <div class="topbar" id="topbar">
+      <button class="back" id="btnBack">←</button>
+      <b id="nowTitle"></b>
+    </div>
+    <div class="stagewrap">
+      <div class="videobox">
+        <div id="yt"></div>
+        <div class="shield" id="shield"></div>
+      </div>
+    </div>
+    <div class="chrome" id="chrome">
+      <button class="cbtn" id="btnReplay" aria-label="сначала">⟲</button>
+      <button class="cbtn big" id="btnPlay" aria-label="играть/пауза">❚❚</button>
+      <div class="bar"><i id="progress"></i></div>
+    </div>
+  </div>
+
+</div>
+<script src="app.js"></script>
+</body>
+</html>
